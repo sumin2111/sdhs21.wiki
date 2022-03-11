@@ -11,6 +11,7 @@ page_사대부고1
 
 * [위키피디아 정보](https://ko.wikipedia.org/wiki/%EC%A0%95%EB%B3%B4)
 * [SW 교육 포탈 EBS 이솦](https://www.ebssw.kr/)
+*[정재현](https://namu.wiki/w/%EC%9E%AC%ED%98%84(NCT))
 
 # 수업 자료들
 
